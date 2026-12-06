@@ -133,6 +133,15 @@ public class GamePanel extends JPanel implements Runnable{
 				repaint();
 				delta--;
 			}
+			// sleep until the next frame is due instead of spinning a core at 100%
+			long waitNs = (long)((1 - delta) * ns);
+			if(waitNs > 0) {
+				try {
+					Thread.sleep(waitNs / 1000000, (int)(waitNs % 1000000));
+				} catch (InterruptedException e) {
+					return;
+				}
+			}
 		}
 		
 		}
