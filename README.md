@@ -19,4 +19,4 @@ This project is IDE-friendly and designed to run easily in **IntelliJ IDEA, Ecli
 ### Run in an IDE
 1. Clone or download this repository:
    ```bash
-   git clone https://github.com/your-username/java-pong.git
+   git clone https://github.com/jahin-7/java-pong-game.git
